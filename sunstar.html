@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunstar Restaurant Menu</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fffaf4;
+      margin: 0;
+      padding: 2rem;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      color: #c0392b;
+      margin-bottom: 1rem;
+    }
+
+    /* Search bar styling */
+    #searchBar {
+      display: block;
+      margin: 0 auto 2rem auto;
+      padding: 10px;
+      width: 80%;
+      max-width: 500px;
+      border: 2px solid #e67e22;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+
+    .menu-section {
+      background-color: #ffffff;
+      border-left: 6px solid #e67e22;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .menu-section h2 {
+      color: #d35400;
+      margin-bottom: 1rem;
+    }
+
+    .menu-item {
+      font-size: 1.1rem;
+      margin: 0.5rem 0;
+      padding: 0.5rem;
+      border-bottom: 1px dashed #ccc;
+    }
+
+    .menu-item:last-child {
+      border-bottom: none;
+    }
+
+    .price {
+      float: right;
+      font-weight: bold;
+      color: #27ae60;
+    }
+
+    .emoji {
+      margin-right: 8px;
+    }
+
+    .footer {
+      text-align: right;
+      font-size: 1rem;
+      margin-top: 3rem;
+      color: #7f8c8d;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🍽️ Sunstar Restaurant Menu</h1>
+
+  <!-- Search bar -->
+  <input type="text" id="searchBar" placeholder="🔍 Search for a dish...">
+
+  <div class="menu-section">
+    <h2>🥗 Starters</h2>
+    <div class="menu-item">🥟 Cheese Corn Balls <span class="price">₹220</span></div>
+    <div class="menu-item">🍤 Golden Fried Prawns <span class="price">₹340</span></div>
+    <div class="menu-item">🍗 Chicken Wings (Spicy) <span class="price">₹280</span></div>
+  </div>
+
+  <div class="menu-section">
+    <h2>🍛 Main Course</h2>
+    <div class="menu-item">🍲 Paneer Butter Masala <span class="price">₹260</span></div>
+    <div class="menu-item">🥘 Chicken Tikka Masala <span class="price">₹320</span></div>
+    <div class="menu-item">🍖 Mutton Rogan Josh <span class="price">₹420</span></div>
+    <div class="menu-item">🐟 Grilled Fish Curry <span class="price">₹380</span></div>
+  </div>
+
+  <div class="menu-section">
+    <h2>🍚 Rice & Biryani</h2>
+    <div class="menu-item">🍚 Veg Fried Rice <span class="price">₹220</span></div>
+    <div class="menu-item">🍗 Chicken Biryani <span class="price">₹350</span></div>
+    <div class="menu-item">🥚 Egg Biryani <span class="price">₹280</span></div>
+    <div class="menu-item">🍖 Mutton Biryani <span class="price">₹450</span></div>
+  </div>
+
+  <div class="menu-section">
+    <h2>🍹 Beverages</h2>
+    <div class="menu-item">🥤 Oreo Shake <span class="price">₹180</span></div>
+    <div class="menu-item">🍓 Strawberry Smoothie <span class="price">₹160</span></div>
+    <div class="menu-item">🍵 Lemon Mint Cooler <span class="price">₹140</span></div>
+  </div>
+
+  <div class="review-section">
+    <h2>🏨 Featured Restaurant: Sunstar Restaurant</h2>
+    <p><strong>Location:</strong> Palai, Kottayam — near KSRTC Bus Station on Marthoma Church Road.</p>
+    <p><strong>About:</strong> Sunstar Residency is a luxurious hotel located in Pala, a vibrant town in Kerala known for its spices, rubber industry, and educational hubs. It offers suite, executive, deluxe, and standard rooms for a comfortable stay.</p>
+    <p><strong>Dining Experience:</strong> The family multi-cuisine restaurant features Nadan, Chinese, North Indian, Continental, Biriyani, Seafood, Fried Chicken, BBQ, Pizza, Tandoor, Thattukada, and Shappu Varieties. Guests can enjoy AC and non-AC seating, a deck for open dining, and a children's play area.</p>
+    <p><strong>Group:</strong> Part of the Sunstar group, which includes convention centers, 4-star hotels, restaurants, and bakeries.</p>
+  </div>
+
+  <div class="footer">
+    — Sunstar Restaurant, Pala Region, Kottayam
+  </div>
+
+  <!-- Search script -->
+  <script>
+    const searchBar = document.getElementById('searchBar');
+    searchBar.addEventListener('keyup', function() {
+      const query = searchBar.value.toLowerCase();
+      const items = document.querySelectorAll('.menu-item');
+      items.forEach(item => {
+        const text = item.textContent.toLowerCase();
+        item.style.display = text.includes(query) ? '' : 'none';
+      });
+    });
+  </script>
+
+</body>
+</html>

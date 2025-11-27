@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salkara Restaurant Menu</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fff8f0;
+      margin: 0;
+      padding: 2rem;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      color: #d35400;
+      margin-bottom: 1rem;
+    }
+
+    /* Search bar styling */
+    #searchBar {
+      display: block;
+      margin: 0 auto 2rem auto;
+      padding: 10px;
+      width: 80%;
+      max-width: 500px;
+      border: 2px solid #27ae60;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+
+    .menu-section {
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .menu-section h2 {
+      color: #27ae60;
+      margin-bottom: 1rem;
+    }
+
+    .menu-item {
+      font-size: 1.1rem;
+      margin: 0.5rem 0;
+      padding: 0.5rem;
+      border-bottom: 1px dashed #ccc;
+    }
+
+    .menu-item:last-child {
+      border-bottom: none;
+    }
+
+    .price {
+      float: right;
+      font-weight: bold;
+      color: #e74c3c;
+    }
+
+    .emoji {
+      margin-right: 8px;
+    }
+
+    .review-section {
+      background-color: #fff3e0;
+      border-left: 6px solid #e67e22;
+      padding: 1.5rem;
+      margin: 2rem auto;
+      max-width: 800px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .review-section h2 {
+      color: #d35400;
+      margin-bottom: 1rem;
+    }
+
+    .review-section p {
+      font-size: 1.05rem;
+      line-height: 1.6;
+      margin-bottom: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🍽️ Salkara Restaurant Menu</h1>
+
+  <!-- Search bar -->
+  <input type="text" id="searchBar" placeholder="🔍 Search for a dish...">
+
+  <div class="menu-section">
+    <h2>🌿 Veg Dishes</h2>
+    <div class="menu-item">🍛 Paneer Butter Masala <span class="price">₹109</span></div>
+    <div class="menu-item">🥞 Ghee Roast Dosa <span class="price">₹49</span></div>
+    <div class="menu-item">🥕 Mixed Vegetable Curry <span class="price">₹49</span></div>
+    <div class="menu-item">🍲 Veg Kurma <span class="price">₹55</span></div>
+    <div class="menu-item">🍚 Veg Fried Rice <span class="price">₹79</span></div>
+    <div class="menu-item">🍜 Masala Upma <span class="price">₹45</span></div>
+  </div>
+
+  <div class="menu-section">
+    <h2>🌶️ Specials</h2>
+    <div class="menu-item">🌯 Chilli Porotta <span class="price">₹140</span></div>
+  </div>
+
+  <div class="menu-section">
+    <h2>🥟 Snacks</h2>
+    <div class="menu-item">🧆 Parippu Vada <span class="price">₹15</span></div>
+    <div class="menu-item">🍘 Uzhunnu Vada <span class="price">₹15</span></div>
+  </div>
+
+  <div class="menu-section">
+    <h2>🍽️ Salkara Specials</h2>
+    <div class="menu-item">🌶️ Mini Chilli Porotta <span class="price">₹125</span></div>
+    <div class="menu-item">🥘 Mini Kothu Porotta <span class="price">₹65</span></div>
+  </div>
+
+  <div class="review-section">
+    <h2>🏨 Featured Restaurant: Salkara</h2>
+    <p>
+      Located in the vibrant heart of Chelavoor, <strong>Salkara Restaurant – Paragon Group</strong> is a cherished culinary haven where tradition meets innovation. Known for its commitment to quality ingredients, delightful flavors, and exceptional service, Salkara invites you to savor a dining experience like no other.
+    </p>
+    <p>
+      The restaurant’s interior is elegantly designed to provide a cozy yet refined ambiance, with warm lighting and tasteful decor that make every meal feel special. Whether you’re here for a quick bite or a leisurely gathering, the inviting atmosphere ensures a memorable dining experience.
+    </p>
+  </div>
+
+  <!-- Search script -->
+  <script>
+    const searchBar = document.getElementById('searchBar');
+    searchBar.addEventListener('keyup', function() {
+      const query = searchBar.value.toLowerCase();
+      const items = document.querySelectorAll('.menu-item');
+      items.forEach(item => {
+        const text = item.textContent.toLowerCase();
+        item.style.display = text.includes(query) ? '' : 'none';
+      });
+    });
+  </script>
+
+</body>
+</html>

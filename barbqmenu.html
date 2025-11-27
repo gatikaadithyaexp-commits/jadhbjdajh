@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bar-B-Que Inn Menu</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fffaf4;
+      margin: 0;
+      padding: 2rem;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      color: #c0392b;
+      margin-bottom: 1rem;
+    }
+
+    /* Search bar styling */
+    #searchBar {
+      display: block;
+      margin: 0 auto 2rem auto;
+      padding: 10px;
+      width: 80%;
+      max-width: 500px;
+      border: 2px solid #e67e22;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+
+    .menu-section {
+      background-color: #ffffff;
+      border-left: 6px solid #e67e22;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .menu-section h2 {
+      color: #d35400;
+      margin-bottom: 1rem;
+    }
+
+    .menu-item {
+      font-size: 1.1rem;
+      margin: 0.5rem 0;
+      padding: 0.5rem;
+      border-bottom: 1px dashed #ccc;
+    }
+
+    .menu-item:last-child {
+      border-bottom: none;
+    }
+
+    .price {
+      float: right;
+      font-weight: bold;
+      color: #27ae60;
+    }
+
+    .emoji {
+      margin-right: 8px;
+    }
+
+    .footer {
+      text-align: right;
+      font-size: 1rem;
+      margin-top: 3rem;
+      color: #7f8c8d;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🍽️ Bar-B-Que Inn Menu</h1>
+
+  <!-- Search bar -->
+  <input type="text" id="searchBar" placeholder="🔍 Search for a dish...">
+
+  <div class="menu-section">
+    <h2>🍢 Starters</h2>
+    <div class="menu-item">🧀 Paneer Chat Patti <span class="price">₹150</span></div>
+    <div class="menu-item">🍗 Chicken 65 <span class="price">₹160</span></div>
+    <div class="menu-item">🍖 Chicken Lollipop <span class="price">₹180</span></div>
+    <div class="menu-item">🐉 Dragon Chicken <span class="price">₹180</span></div>
+    <div class="menu-item">🌆 Shanghai Chicken <span class="price">₹180</span></div>
+  </div>
+
+  <div class="menu-section">
+    <h2>🌯 Rolls</h2>
+    <div class="menu-item">🧀 Paneer Roll <span class="price">₹90</span></div>
+    <div class="menu-item">🍗 Chicken Roll <span class="price">₹100</span></div>
+    <div class="menu-item">🌶️ Kathi Chicken Roll <span class="price">₹110</span></div>
+    <div class="menu-item">🌶️ Veg Schezwan Roll <span class="price">₹100</span></div>
+    <div class="menu-item">🔥 Bar-B-Que Roll (Special) <span class="price">₹140</span></div>
+  </div>
+
+  <div class="menu-section">
+    <h2>🧀 Paneer Dishes</h2>
+    <div class="menu-item">🍲 Kadai Paneer <span class="price">₹150</span></div>
+    <div class="menu-item">🧈 Paneer Makhanwala <span class="price">₹150</span></div>
+    <div class="menu-item">🥘 Paneer Kofta <span class="price">₹150</span></div>
+    <div class="menu-item">🍛 Paneer Butter Masala <span class="price">₹150</span></div>
+  </div>
+
+  <div class="menu-section">
+    <h2>🍚 Rice</h2>
+    <div class="menu-item">🍚 Plain Rice <span class="price">₹100</span></div>
+    <div class="menu-item">🧄 Garlic Rice <span class="price">₹100</span></div>
+    <div class="menu-item">🥬 Veg Fried Rice <span class="price">₹120</span></div>
+    <div class="menu-item">🥚 Egg Fried Rice <span class="price">₹130</span></div>
+    <div class="menu-item">🌶️ Veg Schezwan Fried Rice <span class="price">₹130</span></div>
+    <div class="menu-item">🍗 Chicken Fried Rice <span class="price">₹150</span></div>
+    <div class="menu-item">🌶️ Chicken Schezwan Fried Rice <span class="price">₹160</span></div>
+    <div class="menu-item">🍱 Chinese Fried Rice (Special) <span class="price">₹200</span></div>
+  </div>
+
+  <div class="menu-section">
+    <h2>🍛 Biriyani</h2>
+    <div class="menu-item">🥚 Egg Biriyani <span class="price">₹130</span></div>
+    <div class="menu-item">🍗 Chicken Biriyani <span class="price">₹150</span></div>
+    <div class="menu-item">🔥 Chicken Biriyani (Special) <span class="price">₹180</span></div>
+    <div class="menu-item">⭐ Special Chicken Biriyani <span class="price">₹200</span></div>
+  </div>
+
+  <div class="menu-section">
+    <h2>🔥 Tandoori</h2>
+    <div class="menu-item">🍗 Tandoori Chicken (Half) <span class="price">₹200</span></div>
+    <div class="menu-item">🍗 Tandoori Chicken (Full) <span class="price">₹380</span></div>
+    <div class="menu-item">🔥 Chicken Tikka <span class="price">₹200</span></div>
+  </div>
+
+  <div class="footer">
+    — Bar-B-Que Inn, Anthiyalam, Kottayam
+  </div>
+
+  <!-- Search script -->
+  <script>
+    const searchBar = document.getElementById('searchBar');
+    searchBar.addEventListener('keyup', function() {
+      const query = searchBar.value.toLowerCase();
+      const items = document.querySelectorAll('.menu-item');
+      items.forEach(item => {
+        const text = item.textContent.toLowerCase();
+        item.style.display = text.includes(query) ? '' : 'none';
+      });
+    });
+  </script>
+
+</body>
+</html>
